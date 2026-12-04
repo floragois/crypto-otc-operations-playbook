@@ -1,33 +1,30 @@
 # Crypto, Web3 & Institutional OTC Operations Playbook
 
-Scenario-based workflows for customer operations, API support, payment exceptions, and institutional OTC coordination. The materials focus on clear intake, evidence gathering, customer updates, and correct escalation.
+A fictional customer-operations portfolio demonstrating how I structure support workflows, investigate payment and on-chain exceptions, document handoffs, and keep customers informed.
 
-## Contents
+## Start here
 
-- [Operational workflows](processes/README.md): crypto deposits and withdrawals, fiat rails, OTC execution and settlement, KYB readiness, payment exceptions, API/webhook triage, account security, and incident handling.
-- [Customer macros](macros/README.md): ready-to-adapt response templates organized separately from internal decision steps.
+- [Operations Wiki](wiki/README.md): support principles, routing guide, and a US onboarding knowledge article.
+- [Operational workflows](processes/README.md): 12 decision paths across crypto deposits/withdrawals, fiat rails, OTC, KYB, API/webhooks, DeFi, and security.
+- [Customer macros](macros/README.md): 18 ready-to-adapt customer response templates.
+- [Fictional US onboarding case](examples/us-business-onboarding.md): a synthetic entity review with customer request, Slack handoff, Jira ticket, and acceptance criteria.
+- [Fictional payment exception](examples/slack-jira-payment-exception.md): bank-partner reconciliation through resolution, including the distinction between funding and OTC execution.
+- [Slack handoff template](templates/slack-handoff.md) · [Jira issue template](templates/jira-issue.md)
+- [GitHub Wiki home](https://github.com/floragois/crypto-otc-operations-playbook/wiki): quick navigation for reviewers.
 
-## How to use these examples
+## Portfolio scope
 
-These are original portfolio samples based on common digital-asset support patterns and publicly available help-center material. All customer names, transaction IDs, addresses, amounts, counterparties, and incident details are synthetic. They are not official policies, service-level commitments, or internal procedures of Ripio, Virgo, Circle, Binance, Coinbase, or any other provider.
+All people, companies, balances, references, dates, and incidents in the case studies are invented. These are independent examples based on common public fintech and digital-asset support patterns; they do not describe any employer's internal policy or production system. No confidential source documents are included.
 
-Always confirm the applicable product, jurisdiction, asset/network support, current status page, settlement terms, and escalation path before advising a real customer. Do not promise recovery, timing, price, or settlement that has not been confirmed. Customer support can explain a process but must not give investment, legal, or tax advice.
+Public materials reviewed to inform generic scenarios include an institutional OTC product overview, a business API and onboarding overview, crypto deposit and withdrawal FAQs, on-chain transaction status guidance, and bank-funding help articles. Product rules, supported assets/networks, cutoffs, fees, eligibility, and timelines vary by provider, jurisdiction, and product; verify the current approved source before advising a real customer. The examples intentionally do not reproduce provider-specific thresholds or instructions.
 
-Never ask a customer to disclose a password, one-time code, seed phrase, private key, or full banking credentials. Use approved secure channels for sensitive documentation and follow the organization's security, compliance, and incident-response procedures.
+## How I approach a case
 
-## Public reference material
+1. Confirm the exact flow, impact, identifiers, amount/asset, network or rail, and timestamp.
+2. Compare the internal ledger/order with the relevant bank, partner, status page, or public chain state.
+3. Identify the action owner and keep facts separate from assumptions.
+4. Prevent duplicate transfers, credits, or API retries while the original attempt is unresolved.
+5. Share sensitive evidence only through approved restricted channels; never ask for passwords, MFA codes, seed phrases, private keys, API secrets, or bank login credentials.
+6. Send a specific customer update, record the handoff, and close the loop after the owning team confirms the outcome.
 
-The workflows were informed by public product and support documentation, including:
-
-- [Ripio OTC FAQ (Brazil)](https://help-br.ripio.com/space/HCB/1523518211/FAQ%2B-%2BOTC) and [Ripio OTC for businesses](https://www.ripio.com/en/business/otc): institutional high-volume crypto/fiat trades, tailored support, business payments, and regional treasury use cases.
-- [Ripio Institutional](https://www.ripio.com/en/institutional) and [Ripio Platform](https://platform.ripio.com/): B2B APIs, integrations, sandbox-to-production and company verification concepts.
-- [Circle Help Center: USDC inbound transfers](https://help.circle.com/s/article/FAQs-of-transferring-USDC-into-your-account) and [delayed transfers](https://help.circle.com/support/en/my-transfer-is-delayed?id=kb_article_view&sysparm_article=KB0010977): transaction status, network confirmations, and useful investigation details.
-- [Binance: uncredited deposits](https://www.binance.com/en-UZ/support/faq/detail/115003736451), [blockchain transaction status](https://www.binance.com/en/support/faq/detail/a6f58adc6f5640f8af08aa70a55760f7), and [Spot OTC FAQ](https://www.binance.com/en/support/faq/detail/557f95eaf8fb4460aed0a891d42a1425): common deposit exceptions, TxID-based investigation, RFQ/IOI concepts, and settlement checkpoints.
-- [VirgoCX Support Center](https://virgocx.zendesk.com/hc/en-us) and [wire-transfer FAQ](https://virgocx.zendesk.com/hc/en-us/articles/31936574260500-Frequently-asked-questions-for-Wire-Transfer): public examples of bank-funding, verification, and crypto deposit/withdrawal support topics.
-- [Coinbase transfer troubleshooting](https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting): pending/completed status and wrong-network troubleshooting.
-
-VirgoCX public materials are references for general support patterns only. They do not represent Virgo Wealth's OTC process. Provider policies and product availability can change; these samples avoid provider-specific timing or eligibility promises.
-
-## Portfolio framing
-
-This portfolio demonstrates customer-facing operations judgment: structured triage, clean case notes, cross-functional handoffs, API issue intake, and calm customer communication. It does not claim software engineering, custody authority, trading authority, or access to any provider's internal systems.
+The portfolio focuses on customer-facing operations and technical issue triage. It does not claim software engineering, trading authority, compliance decision authority, custody authority, or access to any provider's internal systems.
